@@ -1,0 +1,17 @@
+class Shape:
+    def __init__(self):
+        pass
+    def area(self):
+        return 0
+class rectangle(Shape):
+    def __init__(self, length, width):
+        super().__init__()
+        self.length = length
+        self.width = width
+    def area(self):
+        print(self.length * self.width)
+
+x = float(input())
+y = float(input())
+shape1 = rectangle(x, y)
+shape1.area()
